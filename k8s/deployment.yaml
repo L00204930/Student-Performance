@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: flask-app
-          image: edwinasweeney/studentperformance:latest
+          image: L00204930/studentperformance:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 5000
