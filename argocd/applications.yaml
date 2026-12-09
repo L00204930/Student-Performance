@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/e-sweeney/Student-Performance.git
+    repoURL: https://github.com/L00204930/Student-Performance.git
     targetRevision: main
     path: k8s
   destination:
