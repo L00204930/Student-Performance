@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/L00204930/Student-Performance.git
+    repoURL: https://github.com/L00204930/mlModel.git
     targetRevision: main
     path: k8s
   destination:
@@ -25,7 +25,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/L00204930/Student-Performance.git
+    repoURL: https://github.com/L00204930/mlModel.git
     targetRevision: main
     path: k8s
   destination:
